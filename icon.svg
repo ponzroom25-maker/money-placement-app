@@ -1,12 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
-  <defs>
-    <pattern id="gingham" width="24" height="24" patternUnits="userSpaceOnUse">
-      <rect width="24" height="24" fill="#fffaf0"/>
-      <rect width="12" height="12" fill="#f0dfb8" opacity=".42"/>
-      <rect x="12" y="12" width="12" height="12" fill="#f0dfb8" opacity=".42"/>
-    </pattern>
-  </defs>
-  <rect width="180" height="180" fill="url(#gingham)"/>
+  <rect width="180" height="180" fill="#f9efd8"/>
 
   <ellipse cx="90" cy="145" rx="58" ry="8" fill="#dfe8d2"/>
 
