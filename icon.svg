@@ -1,23 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
   <defs>
-    <pattern id="gingham" width="28" height="28" patternUnits="userSpaceOnUse">
-      <rect width="28" height="28" fill="#fff9eb"/>
-      <rect width="14" height="14" fill="#f4e4bd" opacity=".55"/>
-      <rect x="14" y="14" width="14" height="14" fill="#f4e4bd" opacity=".55"/>
+    <pattern id="gingham" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#fffaf0"/>
+      <rect width="12" height="12" fill="#f0dfb8" opacity=".42"/>
+      <rect x="12" y="12" width="12" height="12" fill="#f0dfb8" opacity=".42"/>
     </pattern>
   </defs>
   <rect width="180" height="180" fill="url(#gingham)"/>
-  <ellipse cx="90" cy="146" rx="65" ry="9" fill="#e3ebd6"/>
-  <path d="M49 81 90 47l41 34v52h-27v-28H76v28H49z" fill="#fffdf7" stroke="#849576" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M39 83 90 39l51 44" fill="none" stroke="#c98262" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M116 58V45h11v24" fill="#c98262"/>
-  <rect x="82" y="106" width="17" height="27" rx="7" fill="#d6aa4c"/>
-  <circle cx="94" cy="120" r="1.8" fill="#fff8e8"/>
-  <rect x="60" y="89" width="14" height="14" rx="3" fill="#90a27c"/>
-  <rect x="106" y="89" width="14" height="14" rx="3" fill="#90a27c"/>
-  <path d="M20 143h27m-20-1c-1-12 3-21 9-28m-2 14c-6-1-9-4-11-9m17 5c5-3 7-7 8-12" fill="none" stroke="#71875e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="31" cy="124" r="5" fill="#a9bc8d"/>
-  <circle cx="140" cy="136" r="11" fill="#91a67a"/>
-  <circle cx="151" cy="141" r="8" fill="#a4b78c"/>
-  <path d="m148 43 3-7 3 7 7 3-7 3-3 7-3-7-7-3z" fill="#e4b548"/>
+
+  <ellipse cx="90" cy="145" rx="58" ry="8" fill="#dfe8d2"/>
+
+  <path d="M117 63V45h13v34" fill="#bc795c"/>
+  <path d="M40 93 90 49l50 44v43H40z" fill="#fffdf7"/>
+  <path d="M42 92v42h96V92" fill="none" stroke="#7f926f" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M30 82 90 30l60 52-10 11-50-44-50 44z" fill="#c98262" stroke="#b96f50" stroke-width="2" stroke-linejoin="round"/>
+
+  <rect x="59" y="91" width="16" height="16" rx="3" fill="#91a47d"/>
+  <rect x="105" y="91" width="16" height="16" rx="3" fill="#91a47d"/>
+  <path d="M67 91v16m-8-8h16m38-8v16m-8-8h16" stroke="#f7f3e7" stroke-width="2"/>
+  <path d="M79 136v-22a11 11 0 0 1 22 0v22" fill="#d8ad51"/>
+  <circle cx="95" cy="119" r="1.8" fill="#fff8e8"/>
+
+  <circle cx="141" cy="136" r="10" fill="#88a16f"/>
+  <circle cx="152" cy="140" r="7" fill="#a9bb8e"/>
+  <path d="m148 37 3-6 3 6 6 3-6 3-3 6-3-6-6-3z" fill="#e2b74f"/>
 </svg>
