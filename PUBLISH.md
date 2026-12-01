@@ -27,7 +27,7 @@ PRを通さない運用なら、Vercel DashboardでPreviewを検証してから�
 
 ## 4. 更新後
 
-本番URLを開き、旧キャッシュが残っていないか確認します。Service Workerのキャッシュ名はこの更新で更新済みです。ホーム画面アイコンは `apple-touch-icon-v2.png` を使っています。iPhoneでは古いホーム画面アイコンを削除してから、Safariで本番URLを開き「ホーム画面に追加」をやり直してください。VercelのDeployment画面から前のProduction Deploymentへ戻すこともできます。
+本番URLを開き、旧キャッシュが残っていないか確認します。Service Workerのキャッシュ名はこの更新で更新済みです。ホーム画面アイコンは `apple-touch-icon-v3.png` を使っています。iPhoneでは古いホーム画面アイコンを削除してから、Safariで本番URLを開き「ホーム画面に追加」をやり直してください。iOSは追加済みアイコンを端末側に保持するので、再追加が必要です。VercelのDeployment画面から前のProduction Deploymentへ戻すこともできます。
 
 ## Vercelの参考資料
 

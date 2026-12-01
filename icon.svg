@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
-  <rect width="180" height="180" fill="#f9efd8"/>
+  <rect width="180" height="180" fill="#fff4cf"/>
 
-  <g transform="translate(-16.2 -16.2) scale(1.18)">
+  <g transform="translate(-22.5 -22.5) scale(1.25)">
     <ellipse cx="90" cy="145" rx="58" ry="8" fill="#dfe8d2"/>
     <path d="M117 63V45h13v34" fill="#bc795c"/>
     <path d="M40 93 90 49l50 44v43H40z" fill="#fffdf7"/>
