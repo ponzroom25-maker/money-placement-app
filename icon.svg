@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="32" fill="#78856a"/><path d="M24 60 64 27l40 33v43H76V77H52v26H24z" fill="#fffdf8"/><path d="M16 62 64 22l48 40" fill="none" stroke="#e2bb68" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <pattern id="gingham" width="28" height="28" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#fff9eb"/>
+      <rect width="14" height="14" fill="#f4e4bd" opacity=".55"/>
+      <rect x="14" y="14" width="14" height="14" fill="#f4e4bd" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="180" height="180" fill="url(#gingham)"/>
+  <ellipse cx="90" cy="146" rx="65" ry="9" fill="#e3ebd6"/>
+  <path d="M49 81 90 47l41 34v52h-27v-28H76v28H49z" fill="#fffdf7" stroke="#849576" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M39 83 90 39l51 44" fill="none" stroke="#c98262" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 58V45h11v24" fill="#c98262"/>
+  <rect x="82" y="106" width="17" height="27" rx="7" fill="#d6aa4c"/>
+  <circle cx="94" cy="120" r="1.8" fill="#fff8e8"/>
+  <rect x="60" y="89" width="14" height="14" rx="3" fill="#90a27c"/>
+  <rect x="106" y="89" width="14" height="14" rx="3" fill="#90a27c"/>
+  <path d="M20 143h27m-20-1c-1-12 3-21 9-28m-2 14c-6-1-9-4-11-9m17 5c5-3 7-7 8-12" fill="none" stroke="#71875e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="31" cy="124" r="5" fill="#a9bc8d"/>
+  <circle cx="140" cy="136" r="11" fill="#91a67a"/>
+  <circle cx="151" cy="141" r="8" fill="#a4b78c"/>
+  <path d="m148 43 3-7 3 7 7 3-7 3-3 7-3-7-7-3z" fill="#e4b548"/>
+</svg>
