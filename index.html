@@ -28,8 +28,8 @@
     <div class="role-explain-grid"><article><h3>① 使う</h3><p>毎月の生活費や固定費など、近いうちに使うお金</p><small>例：食費・日用品・家賃・カード引き落とし</small></article><article><h3>② 守る</h3><p>急な出費や収入減に備え、現金で残しておくお金</p><small>例：生活防衛費・医療費・家電の故障</small></article><article><h3>③ 貯める</h3><p>使う予定や目的が決まっているお金</p><small>例：積立貯金・教育費・旅行・車・住宅・税金</small></article><article><h3>④ 増やす</h3><p>当面使う予定がなく、長期間かけて育てるお金</p><small>例：NISA・iDeCo・投資信託</small></article></div>
     <div class="section-head"><div><h3>口座ごとに使い方を設定</h3><p>口座ごとに役割を選んでください</p></div></div><div id="accountRoleAssignments" class="account-role-assignments"></div>
     <div class="section-head"><div><h3>役割別にいくらある？</h3><p>口座の役割から自動集計</p></div></div><div id="roleRows" class="role-summary-list"></div>
-    <div class="panel"><div class="section-head compact"><div><h3>積立貯金を目的別に整理</h3></div><button class="secondary" id="addGoal">＋ 積立貯金を追加</button></div><p class="muted">目的ごとの目標・現在額・置き場所・使う時期を記録できます。</p><div id="goalRows" class="goal-table"></div><p id="goalEmpty" class="empty-inline">目的別の入力欄はまだありません。</p></div>
-    <div class="panel cash-panel"><h3>現金で残す金額の整理</h3><p class="muted">STEP1の現金・預貯金と、STEP2で決めた目標額から計算します。</p><div id="cashPlan" class="cash-plan"></div><div class="calculation-note">ここで出た金額は目安です。すべてを運用に回す必要はありません。収入の変化や、近い将来の大きな支出も含めて考えましょう。<br>投資に回せるお金は、長期間使わないお金の金額です。これは使う・守るの目標金額を入力すると計算されます。</div></div>
+    <div class="panel"><div class="section-head compact"><div><h3>積立貯金を目的別に整理</h3></div><button class="secondary" id="addGoal">＋ 積立貯金を追加</button></div><p class="muted">目的ごとの目標・現在額・置き場所・使う時期を記録してください。</p><div id="goalRows" class="goal-table"></div></div>
+    <div class="panel cash-panel"><h3>現金で残す金額の整理</h3><p class="muted">1〜3年以内に使う金額と、生活防衛費から整理します。</p><div id="cashPlan" class="cash-plan"></div><div class="calculation-note">ここで出た金額は目安です。すべてを運用に回す必要はありません。収入の変化や、近い将来の大きな支出も含めて考えましょう。<br>1〜3年以内に使う金額は、使う口座と積立貯金（1年以内・1〜3年）の目標金額から自動計算します。目標金額が0円の場合は現在の金額を使います。生活防衛費は1ヶ月の生活費×選んだ月数です。投資に回せる金額は現金・預貯金から差し引いた目安です。</div></div>
     <div class="step-navigation"><button type="button" class="primary step-next" data-next-view="step3">STEP 3へ進む <span aria-hidden="true">→</span></button></div>
   </section>
   <section id="view-step3" class="view">

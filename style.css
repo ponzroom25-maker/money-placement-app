@@ -239,3 +239,37 @@ input:focus,select:focus,textarea:focus{border-color:#c9a54f;box-shadow:0 0 0 3p
  .cash-target-line input{font-size:12px;padding:7px 6px}
 }
 .role-assign-empty{display:block;margin:0;padding:14px 12px;border:1px dashed var(--line);border-radius:12px;background:var(--paper);text-align:center}
+
+/* STEP 2: show only entered savings goals and make the reserve formula easy to scan. */
+.goal-header,.goal-row{grid-template-columns:minmax(130px,1.2fr) minmax(100px,.8fr) minmax(100px,.8fr) minmax(120px,1.1fr) minmax(100px,.8fr) 60px}
+.cash-defense-card{margin:14px 0;padding:15px 16px;border:1px solid #e9e3d7;border-radius:14px;background:#fffaf0}
+.cash-defense-title{display:block;margin-bottom:10px;color:#56664e;font-size:15px}
+.cash-defense-equation{display:grid;grid-template-columns:minmax(150px,1fr) 28px minmax(120px,.65fr) 28px minmax(145px,.85fr);align-items:end;gap:8px}
+.cash-defense-equation label{min-width:0;color:var(--muted);font-size:11px;font-weight:650}
+.cash-defense-equation input,.cash-defense-equation select{margin:4px 0 0;padding:8px 10px;border-color:#eadba9;background:#fff5d8;text-align:right}
+.cash-operator{align-self:center;padding-top:18px;color:#987b37;text-align:center;font-size:19px;font-weight:800}
+.cash-defense-output{display:flex;min-width:0;flex-direction:column;justify-content:center;gap:2px;min-height:62px;padding:7px 11px;border:1px solid #dce6d4;border-radius:10px;background:#edf2e8}
+.cash-defense-output span{color:var(--muted);font-size:10px}
+.cash-defense-output strong{overflow-wrap:anywhere;color:#4e684b;font-size:18px;text-align:right}
+.cash-overview-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0 14px}
+.cash-overview-card{display:flex;min-width:0;min-height:100px;flex-direction:column;justify-content:center;gap:6px;padding:16px 19px;border:1px solid transparent;border-radius:15px}
+.cash-overview-card span{font-size:13px;font-weight:700}
+.cash-overview-card strong{font-size:clamp(23px,3.3vw,32px);line-height:1.25;letter-spacing:-.02em;overflow-wrap:anywhere}
+.cash-current-card{border-color:#dce7d7;background:#eef4eb;color:#53694d}
+.cash-near-card{border-color:#eee0b9;background:#fff6df;color:#806833}
+@media(max-width:760px){
+ .goal-row{grid-template-columns:1fr 1fr;gap:8px}
+ .goal-row>*:first-child{grid-column:1;grid-row:1;align-self:center;overflow-wrap:anywhere}
+ .goal-row button{grid-column:2;grid-row:1;justify-self:end;min-width:58px}
+ .cash-defense-card{padding:12px}
+ .cash-defense-equation{grid-template-columns:minmax(0,1fr) 22px minmax(90px,.75fr);gap:6px}
+ .cash-defense-equation input,.cash-defense-equation select{padding:8px 6px;font-size:13px}
+ .cash-operator{padding-top:18px}
+ .cash-operator.equals{grid-column:2;grid-row:2}
+ .cash-defense-output{grid-column:3;grid-row:2;min-height:56px;padding:6px 8px}
+ .cash-defense-output strong{font-size:16px}
+ .cash-overview-cards{grid-template-columns:1fr;gap:8px;margin:10px 0}
+ .cash-overview-card{min-height:78px;padding:12px 14px;gap:3px}
+ .cash-overview-card span{font-size:12px}
+ .cash-overview-card strong{font-size:26px}
+}
